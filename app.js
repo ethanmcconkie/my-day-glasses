@@ -10,7 +10,7 @@
   var CONFIG = {
     appName: 'JARVIS',
     api: {
-      baseUrl: 'https://harmony-budapest-guarantees-groundwater.trycloudflare.com',
+      baseUrl: 'https://generous-motion-progress-secrets.trycloudflare.com',
       cacheDuration: 60 * 1000, // live schedule — keep it fresh
     },
     splashMinMs: 2200,
