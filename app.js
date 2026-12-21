@@ -10,7 +10,7 @@
   var CONFIG = {
     appName: 'JARVIS',
     api: {
-      baseUrl: 'https://holidays-wellington-colorado-stylish.trycloudflare.com',
+      baseUrl: 'https://fantasy-themes-eden-swap.trycloudflare.com',
       cacheDuration: 60 * 1000, // live schedule — keep it fresh
     },
     splashMinMs: 2200,
