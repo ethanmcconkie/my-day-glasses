@@ -10,7 +10,7 @@
   var CONFIG = {
     appName: 'JARVIS',
     api: {
-      baseUrl: 'https://formal-rotation-hawaiian-marketplace.trycloudflare.com',
+      baseUrl: 'https://scott-robust-genealogy-fibre.trycloudflare.com',
       cacheDuration: 60 * 1000, // live schedule — keep it fresh
     },
     splashMinMs: 2200,
