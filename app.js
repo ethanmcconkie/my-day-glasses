@@ -10,7 +10,7 @@
   var CONFIG = {
     appName: 'JARVIS',
     api: {
-      baseUrl: 'https://eve-picked-affected-thereafter.trycloudflare.com',
+      baseUrl: 'https://rush-dropped-intellectual-angle.trycloudflare.com',
       cacheDuration: 60 * 1000, // live schedule — keep it fresh
     },
     splashMinMs: 2200,
