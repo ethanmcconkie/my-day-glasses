@@ -10,7 +10,7 @@
   var CONFIG = {
     appName: 'JARVIS',
     api: {
-      baseUrl: 'https://rush-dropped-intellectual-angle.trycloudflare.com',
+      baseUrl: 'https://harder-forget-dynamic-pulling.trycloudflare.com',
       cacheDuration: 60 * 1000, // live schedule — keep it fresh
     },
     splashMinMs: 2200,
